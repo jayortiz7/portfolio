@@ -12,7 +12,8 @@ function Project() {
     return(
     <div className="projects-container" id="projects">
         <h1>Personal Projects</h1>
-        <div className="project">
+        <div className="projects-grid">
+            <div className="project">
                 <a href="https://jayortiz7.github.io/sports_dash/" target="_blank" rel="noreferrer"><img src={mock06} className="zoom" alt="thumbnail" width="75%"/></a>
                 <a href="https://jayortiz7.github.io/sports_dash/" target="_blank" rel="noreferrer"><h2>Sports Dash</h2></a>
                 <p>
@@ -24,7 +25,6 @@ function Project() {
                     <a href="https://github.com/jayortiz7/sports_dash/" target="_blank" rel="noreferrer" > View repo here. </a>
                 </p>
             </div>
-        <div className="projects-grid">
             <div className="project">
                 <a href="https://jayortiz7.github.io/WitchSimulator/" target="_blank" rel="noreferrer"><img src={mock05} className="zoom" alt="thumbnail" width="75%"/></a>
                 <a href="https://jayortiz7.github.io/WitchSimulator/" target="_blank" rel="noreferrer"><h2>WitchSimulator</h2></a>
